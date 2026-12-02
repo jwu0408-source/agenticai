@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__
+*.pdf
+chap05/ffmpeg-7.1.1-full_build-shared/
+.ipynb_checkpoints/

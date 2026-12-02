@@ -1,0 +1,47 @@
+[
+    {
+        "no": 1,
+        "eng": "Which of the following descriptions of the problem is incorrect?\n- (1) The object started at a point with height \\( h \\).\n- (2) The object's speed in section \\( S_2 \\) is \\( 3v \\).\n- (3) The object's speed in section \\( S_5 \\) is \\( 2v \\).\n- (4) The starting point height is \\( \\frac{3}{4}h \\).",
+        "img": "104441128.2.jpg"
+    },
+    {
+        "no": 2,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) Many people are gathered in a conference hall.\n- (2) The phrase 'DIVE 2024 IN BUSAN' is on the central wall.\n- (3) People appear to be working at their laptops.\n- (4) Everyone is wearing red clothes.",
+        "img": "busan_dive.jpg"
+    },
+    {
+        "no": 3,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) A yellow sculpture is located on the left side of the image.\n- (2) One of the buildings has the words \"Local Stitch.\"\n- (3) The weather appears to be cloudy.\n- (4) There is a building made of red bricks.",
+        "img": "local_stitch.jpg"
+    },
+    {
+        "no": 4,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) The interior of a café is visible, and people are ordering drinks.\n- (2) There is a counter with a distinctive yellow wall.\n- (3) There is a bookshelf on the left wall.\n- (4) All the chairs are black.",
+        "img": "local_stitch_terrarosa.jpg"
+    },
+    {
+        "no": 5,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) There is a brick building in the image.\n- (2) An orange cone is placed in front of the building.\n- (3) An air conditioner is installed in the top floor window of the building.\n- (4) The sign 'PERSONAL COFFEE' is visible.",
+        "img": "mangwon.jpg"
+    },
+    {
+        "no": 6,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) There are various types of bread displayed on the bakery counter.\n- (2) The prices on the tags are all the same.\n- (3) The staff is wearing a hat and apron.\n- (4) A variety of bread is stacked on the shelves.",
+        "img": "mangwon_bakery.jpg"
+    },
+    {
+        "no": 7,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) Some people are engaged in construction work.\n- (2) There is a store named \"뉴트리코어\".\n- (3) Trees are planted along the street.\n- (4) \"베이커리카페 폼베르\" is located inside a store.",
+        "img": "sangam_interior.jpg"
+    },
+    {
+        "no": 8,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) People are sitting and having a conversation around the tables.\n- (2) Several lights are installed on the ceiling.\n- (3) There is a piano placed inside the room.\n- (4) The floor is made of wood.",
+        "img": "seolleung_terrarosa.jpg"
+    },
+    {
+        "no": 9,
+        "eng": "Which of the following descriptions of the image is incorrect?\n- (1) People are queuing to board a bus.\n- (2) The bus is parked along the road.\n- (3) There is a small café in front of the building.\n- (4) A man is talking on the phone.",
+        "img": "stanford_coffee.jpg"
+    }
+]
